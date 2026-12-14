@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Logo do ARA 474 Conversor Universal: quadro de giz com moeda">
+  <rect x="8" y="18" width="144" height="118" rx="6" fill="#6d4f30"/>
+  <rect x="18" y="28" width="124" height="98" fill="#22392e"/>
+  <path d="M8 18 L152 18 L144 34 L16 34 Z" fill="#7a2e2a"/>
+  <path d="M34 18 L52 18 L48 34 L32 34 Z M78 18 L96 18 L94 34 L76 34 Z M122 18 L140 18 L136 34 L120 34 Z" fill="#e9dcc0"/>
+  <text x="80" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#f4ecd8">1 milha</text>
+  <text x="80" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#e8c96a">= 1,609344 km</text>
+  <line x1="38" y1="96" x2="122" y2="96" stroke="#f4ecd8" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+  <text x="80" y="116" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#cfe0c8">474</text>
+  <circle cx="132" cy="128" r="20" fill="#e8c96a" stroke="#a8822f" stroke-width="3"/>
+  <text x="132" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#6d5510">R$</text>
+</svg>

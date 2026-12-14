@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="454" viewBox="0 0 820 454" role="img" aria-label="Quanto vale uma unidade de comprimento em metros, escala logarítmica">
+<rect width="820" height="454" fill="#22392e"/>
+<rect x="10" y="10" width="800" height="434" fill="none" stroke="#8a6b45" stroke-width="6"/>
+<text x="410" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#f4ecd8">Quadro de giz — 1 unidade de comprimento, em metros</text>
+<text x="410" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#cfe0c8">escala logarítmica · ARA 474 Conversor Universal · fatores exatos</text>
+<line x1="150.0" y1="84" x2="150.0" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="150.0" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">0,001 m</text>
+<line x1="229.4" y1="84" x2="229.4" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="229.4" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">0,01 m</text>
+<line x1="308.7" y1="84" x2="308.7" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="308.7" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">0,1 m</text>
+<line x1="388.1" y1="84" x2="388.1" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="388.1" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">1 m</text>
+<line x1="467.5" y1="84" x2="467.5" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="467.5" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">10 m</text>
+<line x1="546.8" y1="84" x2="546.8" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="546.8" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">100 m</text>
+<line x1="626.2" y1="84" x2="626.2" y2="398" stroke="#f4ecd8" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+<text x="626.2" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#cfe0c8">1.000 m</text>
+<text x="138" y="108" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">milímetro</text>
+<rect x="150" y="95" width="2.0" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="150.0" cy="102" r="3.5" fill="#f4ecd8"/>
+<text x="160.0" y="108" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 mm = 0,001 m</text>
+<text x="138" y="142" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">centímetro</text>
+<rect x="150" y="129" width="79.4" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="229.4" cy="136" r="3.5" fill="#f4ecd8"/>
+<text x="239.4" y="142" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 cm = 0,01 m</text>
+<text x="138" y="176" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">polegada</text>
+<rect x="150" y="163" width="111.5" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="261.5" cy="170" r="3.5" fill="#f4ecd8"/>
+<text x="271.5" y="176" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 pol = 0,0254 m</text>
+<text x="138" y="210" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">pé</text>
+<rect x="150" y="197" width="197.1" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="347.1" cy="204" r="3.5" fill="#f4ecd8"/>
+<text x="357.1" y="210" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 pé = 0,3048 m</text>
+<text x="138" y="244" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">jarda</text>
+<rect x="150" y="231" width="235.0" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="385.0" cy="238" r="3.5" fill="#f4ecd8"/>
+<text x="395.0" y="244" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 jarda = 0,9144 m</text>
+<text x="138" y="278" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">metro</text>
+<rect x="150" y="265" width="238.1" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="388.1" cy="272" r="3.5" fill="#f4ecd8"/>
+<text x="398.1" y="278" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 m = 1 m</text>
+<text x="138" y="312" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">quilômetro</text>
+<rect x="150" y="299" width="476.2" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="626.2" cy="306" r="3.5" fill="#f4ecd8"/>
+<text x="636.2" y="312" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 km = 1.000 m</text>
+<text x="138" y="346" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">milha</text>
+<rect x="150" y="333" width="492.6" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="642.6" cy="340" r="3.5" fill="#f4ecd8"/>
+<text x="652.6" y="346" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 milha = 1.609,344 m</text>
+<text x="138" y="380" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">milha náutica</text>
+<rect x="150" y="367" width="497.4" height="14" rx="2" fill="#e8c96a" fill-opacity="0.85"/>
+<circle cx="647.4" cy="374" r="3.5" fill="#f4ecd8"/>
+<text x="657.4" y="380" font-family="Georgia, serif" font-size="13" fill="#f4ecd8">1 mn = 1.852 m</text>
+</svg>
