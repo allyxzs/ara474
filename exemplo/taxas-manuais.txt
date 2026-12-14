@@ -1,0 +1,12 @@
+# Taxas MANUAIS de exemplo do ARA 474 — números redondos de quadro de
+# giz, NÃO cotações reais. O programa nunca busca cotação na rede:
+# quem escreve a taxa é você, aqui, no --taxas, na página ou na API.
+#
+# Uso:  bin/ara474 converter 100 USD BRL --taxas USD=5,40,EUR=5,90
+#
+# BRL por unidade (edite à vontade):
+USD = 5,20
+EUR = 5,60
+GBP = 6,60
+JPY = 0,035
+ARS = 0,005
