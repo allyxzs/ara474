@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara474
+          ./bin/ara474 --version
+          node --test tests/*.test.ts
+      - name: Demonstração e conversão
+        run: |
+          ./bin/ara474 demo
+          ./bin/ara474 converter 1 milha km
+          ./bin/ara474 converter 100 USD BRL --taxas USD=5,40
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara474 grafico > /tmp/ara474-grafico.svg
+          diff assets/grafico.svg /tmp/ara474-grafico.svg
