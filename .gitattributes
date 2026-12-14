@@ -1,0 +1,5 @@
+*.ts linguist-language=TypeScript
+bin/ara474 linguist-language=TypeScript
+assets/*.svg linguist-generated=true
+assets/*.png binary
+assets/*.gif binary
